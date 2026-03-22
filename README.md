@@ -1,6 +1,6 @@
 # 👨‍💻 Carlos Adrians  
 
-🎓 Estudante de Sistemas de Informação (4º período) - Unifacisa  
+🎓 Estudante de Sistemas de Informação (5º período) - Unifacisa  
 🚀 Desenvolvedor Full Stack  
 💡 Apaixonado por tecnologia, inovação e aprendizado contínuo  
 
